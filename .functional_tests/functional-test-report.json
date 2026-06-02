@@ -1,0 +1,154 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "SPRING_BOOT_REST_API",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": null,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.project"
+    },
+    "recommendedFunctionalTools": [
+      "REST_ASSURED"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/attendance/fetch"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/"
+      },
+      {
+        "method": "POST",
+        "path": "/api/attendance/send-email"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/history"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-email-html"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 59025,
+      "baseUrl": "http://localhost:59025"
+    }
+  },
+  "testPlan": {
+    "strategy": "template_rendered_from_project_profile",
+    "planning": {
+      "mode": "deterministic_profile",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v1",
+      "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+      "llmProvider": "huggingface",
+      "llmMessage": "LLM functional planning failed; deterministic plan retained: Expecting value: line 1 column 1 (char 0)"
+    },
+    "tests": [
+      {
+        "name": "GET /api/attendance/fetch returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "expectedStatus": 200
+      },
+      {
+        "name": "GET /api/attendance/ returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/",
+        "expectedStatus": 200
+      },
+      {
+        "name": "POST /api/attendance/send-email returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "expectedStatus": 200
+      },
+      {
+        "name": "GET /api/attendance/history returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "expectedStatus": 200
+      },
+      {
+        "name": "GET /api/attendance/send-email-html returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "expectedStatus": 200
+      },
+      {
+        "name": "GET /api/attendance/send-weekly-email-html returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "expectedStatus": 200
+      },
+      {
+        "name": "GET /api/attendance/weekly-preview returns success",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "expectedStatus": 200
+      }
+    ]
+  },
+  "generatedFiles": [
+    "C:\\migrations\\workspace_restores\\1df77645-d565-4456-9134-59174465d79e\\tests-20260602-124723-17f2a3dd\\.functional_tests\\restassured\\src\\test\\java\\GeneratedRestAssuredFunctionalTest.java",
+    "C:\\migrations\\workspace_restores\\1df77645-d565-4456-9134-59174465d79e\\tests-20260602-124723-17f2a3dd\\.functional_tests\\restassured\\pom.xml"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "managed_container",
+    "containerRequired": false,
+    "containerAvailable": true,
+    "containerBinary": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "appStartCommand": "java -jar target/*.jar --server.port=59025",
+    "runnerCommands": [],
+    "baseUrl": "http://localhost:59025",
+    "containerBaseUrl": "http://host.docker.internal:59025",
+    "message": "Functional test scripts generated and managed container runtime is available."
+  },
+  "execution": {
+    "status": "startup_unavailable",
+    "message": "No runnable Spring Boot jar was found or built; functional runtime tests were skipped.",
+    "startup": {
+      "required": true,
+      "started": false,
+      "message": "No runnable Spring Boot jar was found or built; functional runtime tests were skipped."
+    },
+    "runners": [],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0
+  }
+}
